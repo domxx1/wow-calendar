@@ -33,8 +33,8 @@
       "type": "patch",
       "estimated": true,
       "note": "Finsternis (Eclipse) / letztes großes Inhaltsupdate von Midnight",
-      "description": "Blizzard bestätigt Finsternis (Eclipse) als letztes großes Inhaltsupdate von Midnight. Das Datum 17. Februar 2027 ist eine unbestätigte Prognose, kein offizieller Veröffentlichungstermin.",
-      "source": "https://worldofwarcraft.blizzard.com/de-de/news/24298591"
+      "description": "Blizzard hat am 14. Dezember 2026 die ursprünglich für Ende Januar geplante Veröffentlichung von Finsternis (12.2) auf Mitte Februar verschoben. Voraussichtlicher EU-Termin: 17. Februar 2027, noch nicht endgültig bestätigt. Blizzard überprüft außerdem den bisherigen Patch-Rhythmus; spätere Prognosen bleiben unsicher.",
+      "source": "https://worldofwarcraft.blizzard.com/de-de/news/24317870"
     },
     {
       "uid": "wow-patch-12-2-5-20270324@wowcalendarexport",
@@ -59,7 +59,8 @@
       "type": "patch",
       "estimated": true,
       "note": "The Last Titan / 13.0",
-      "description": "Prognose aus der am 01.10.2026 bereitgestellten Patch-Kadenz-Roadmap von @DarkLeafCoven. Nicht offiziell von Blizzard bestätigt."
+      "description": "The Last Titan ist das finale Kapitel der Weltenseelen-Saga (13.0). Blizzard kündigte am 14. Dezember 2026 eine ausführliche Enthüllung kurz nach Finsternis und dem Abschluss von Midnight an. Ein Veröffentlichungstermin ist nicht bestätigt; der 8. September 2027 bleibt eine unverbindliche Prognose. Blizzard überprüft den bisherigen Patch-Rhythmus.",
+      "source": "https://worldofwarcraft.blizzard.com/de-de/news/24317870"
     },
     {
       "uid": "wow-blizzcon-2026@wowcalendarexport",
